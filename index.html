@@ -18,6 +18,7 @@
 <link rel="canonical" href="https://monalishapokharel.github.io/">
 <meta name="theme-color" content="#1F2A5C">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%231F2A5C'/%3E%3Ccircle cx='46' cy='18' r='7' fill='%23F4A51C'/%3E%3Ctext x='29' y='45' text-anchor='middle' font-family='Arial' font-weight='800' font-size='26' fill='%23FBFCFE'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" href="img/sb-chat.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -188,11 +189,11 @@ p{margin:0}
 .lights{display:flex;gap:6px}.lights i{width:10px;height:10px;border-radius:50%;background:#C9D0E6}
 .url{font:12.5px var(--mono);color:var(--muted);background:#fff;border-radius:999px;padding:5px 12px;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;border:1px solid var(--line)}
 .screen{position:relative;aspect-ratio:1920/1140;background:#F7F1EA}
-.screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s ease,transform .8s var(--ease);transform:scale(1.02)}
-.screen img.on{opacity:1;transform:scale(1)}
+.screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .3s ease}
+.screen img.on{opacity:1}
 .phone{position:absolute;right:-18px;bottom:0;width:27%;min-width:130px;aspect-ratio:540/1123;border-radius:28px;background:#0E1333;padding:8px;box-shadow:0 30px 60px -20px rgba(14,19,51,.6);animation:float 7s ease-in-out infinite}
 .phone .in{position:relative;width:100%;height:100%;border-radius:21px;overflow:hidden;background:#F7F1EA}
-.phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .6s}
+.phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .3s ease}
 .phone img.on{opacity:1}
 .phone::before{content:"";position:absolute;top:13px;left:50%;width:30%;height:5px;border-radius:5px;background:#0E1333;transform:translateX(-50%);z-index:2}
 .shot-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
@@ -200,7 +201,7 @@ p{margin:0}
 .shot-tabs button:hover{color:var(--ink);border-color:var(--indigo)}
 .shot-tabs button[aria-selected="true"]{background:var(--indigo);border-color:var(--indigo);color:#fff}
 .shot-tabs button .bar{position:absolute;left:0;bottom:0;height:3px;background:var(--gold);width:0}
-.shot-tabs button[aria-selected="true"] .bar.run{animation:fill 5s linear forwards}
+.shot-tabs button[aria-selected="true"] .bar.run{animation:fill 3.5s linear forwards}
 @keyframes fill{to{width:100%}}
 @media (max-width:1000px){.case{grid-template-columns:minmax(0,1fr);gap:40px}.phone{right:-6px}}
 @media (max-width:640px){.phone{display:none}}
@@ -483,14 +484,16 @@ p{margin:0}
           <div class="browser-bar"><div class="lights" aria-hidden="true"><i></i><i></i><i></i></div><div class="url" id="shotUrl">studybuddy-np.infinityfreeapp.com/study_room.php</div></div>
           <div class="screen">
             <img class="on" data-shot="chat" src="img/sb-chat.jpg" width="1920" height="1140" alt="StudyBuddy group chat with members, a video call button, shared files and a conversation about database normalization">
-            <img data-shot="dashboard" src="img/sb-dashboard.jpg" width="1920" height="1140" loading="lazy" alt="StudyBuddy dashboard with a welcome banner, counters, your groups and recent activity">
-            <img data-shot="groups" src="img/sb-groups.jpg" width="1920" height="1140" loading="lazy" alt="StudyBuddy page for finding and joining public study groups">
-            <img data-shot="login" src="img/sb-login.jpg" width="1920" height="1140" loading="lazy" alt="StudyBuddy sign-in page with a Continue with Google button">
+            <img data-shot="dashboard" src="img/sb-dashboard.jpg" width="1920" height="1140" alt="StudyBuddy dashboard with a welcome banner, counters, your groups and recent activity">
+            <img data-shot="groups" src="img/sb-groups.jpg" width="1920" height="1140" alt="StudyBuddy page for finding and joining public study groups">
+            <img data-shot="login" src="img/sb-login.jpg" width="1920" height="1140" alt="StudyBuddy sign-in page with a Continue with Google button">
           </div>
         </div>
         <div class="phone" aria-hidden="true"><div class="in">
-          <img class="on" src="img/sb-phone-chat.jpg" alt="" width="540" height="1123">
-          <img src="img/sb-phone-dash.jpg" alt="" width="540" height="1123" loading="lazy">
+          <img class="on" data-shot="chat" src="img/sb-phone-chat.jpg" alt="" width="540" height="1123">
+          <img data-shot="dashboard" src="img/sb-phone-dash.jpg" alt="" width="540" height="1123">
+          <img data-shot="groups" src="img/sb-phone-groups.jpg" alt="" width="540" height="1123">
+          <img data-shot="login" src="img/sb-phone-login.jpg" alt="" width="540" height="1123">
         </div></div>
         <div class="shot-tabs" role="tablist" aria-label="StudyBuddy screens">
           <button role="tab" aria-selected="true" data-shot="chat">Group chat<i class="bar"></i></button>
@@ -787,8 +790,8 @@ function show(i, user){ sIdx = i; const key = sTabs[i].dataset.shot;
   sTabs.forEach((t, k) => { t.setAttribute('aria-selected', k === i); const b = t.querySelector('.bar'); b.classList.remove('run'); void b.offsetWidth; if (k === i && !reduced && !user) b.classList.add('run'); });
   sImgs.forEach(im => im.classList.toggle('on', im.dataset.shot === key));
   $('shotUrl').textContent = 'studybuddy-np.infinityfreeapp.com/' + shots[key];
-  pImgs.forEach((im, k) => im.classList.toggle('on', k === (key === 'dashboard' || key === 'groups' ? 1 : 0)));
-  clearTimeout(sTimer); if (!reduced && !user) sTimer = setTimeout(() => { if (!sPaused) show((sIdx + 1) % sTabs.length); }, 5000);
+  pImgs.forEach(im => im.classList.toggle('on', im.dataset.shot === key));
+  clearTimeout(sTimer); if (!reduced && !user) sTimer = setTimeout(() => { if (!sPaused) show((sIdx + 1) % sTabs.length); }, 3500);
 }
 sTabs.forEach((t, i) => t.addEventListener('click', () => show(i, true)));
 const browser = $('browser'), devices = document.querySelector('.devices');
