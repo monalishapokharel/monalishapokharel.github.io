@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Monalisha Pokharel — Full Stack Developer</title>
-<meta name="description" content="Monalisha Pokharel, full stack developer in Lalitpur, Nepal. React, Node.js, PHP, PostgreSQL and MySQL. Creator of StudyBuddy.">
+<meta name="description" content="Monalisha Pokharel, full stack developer in Lalitpur, Nepal. React, Node.js, PHP, PostgreSQL and MySQL. Creator of StudyBuddy and KothaFinder.">
 <meta property="og:title" content="Monalisha Pokharel — Full Stack Developer">
 <meta property="og:description" content="Full stack developer in Lalitpur, Nepal. Builder of StudyBuddy, a study-group platform with chat, file sharing and video calls.">
 <meta property="og:type" content="website">
@@ -209,6 +209,9 @@ p{margin:0}
 @media (max-width:1000px){.case{grid-template-columns:minmax(0,1fr);gap:40px}.phone{right:-6px}}
 @media (max-width:640px){.phone{display:none}}
 
+.case.next{margin-top:130px;padding-top:110px;border-top:1px solid var(--line)}
+.demo-note{margin-top:16px;font-size:14.5px;color:var(--muted);max-width:52ch}
+.stack .dot{width:8px;height:8px;border-radius:50%;background:var(--indigo)}
 .story{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:80px}
 .story div{background:#fff;border-radius:18px;padding:24px;border:1px solid var(--line);position:relative}
 .story .lbl{font:700 13px var(--mono);color:var(--gold);display:block;margin-bottom:10px;letter-spacing:.02em}
@@ -420,7 +423,7 @@ p{margin:0}
         <div class="ed-body">
           <div class="gutter" id="gutter" aria-hidden="true"></div>
           <div class="code" id="code" aria-hidden="true"></div>
-          <p class="sr">Monalisha Pokharel: full stack developer in Lalitpur, Nepal. Frontend: React, JavaScript, Tailwind CSS. Backend: Node.js, Express, PHP. Databases: PostgreSQL and MySQL. Built and launched StudyBuddy. Currently a Full Stack Developer Intern at J-NEX Nepal.</p>
+          <p class="sr">Monalisha Pokharel: full stack developer in Lalitpur, Nepal. Frontend: React, JavaScript, Tailwind CSS. Backend: Node.js, Express, PHP. Databases: PostgreSQL and MySQL. Built and launched StudyBuddy and KothaFinder. Currently a Full Stack Developer Intern at J-NEX Nepal.</p>
         </div>
         <div class="ed-foot" id="edFoot" aria-hidden="true"><b>✓</b> compiled with 0 errors</div>
       </div>
@@ -451,7 +454,7 @@ p{margin:0}
       <h2 class="sr">About me</h2>
       <p>I like owning a feature from start to finish: the screen, the server code, the database and the release.</p>
       <p>My degree is in Business Information Systems from Kathmandu University, so I understand why a feature matters to the business, not only how to code it. I started out writing SQL reports for managers at Swift Technology. Today I'm a full stack developer intern at J-NEX Nepal, building billing, payments, reporting and admin features for a web app that businesses rely on.</p>
-      <p>Outside work I built StudyBuddy, a study-group platform, on my own: design, code, security and hosting. I care about clean code, safe data and pages that work well on a phone.</p>
+      <p>Outside work I built StudyBuddy, a study-group platform, and KothaFinder, a room finder for Kathmandu Valley, on my own: design, code, security and hosting. I care about clean code, safe data and pages that work well on a phone.</p>
     </div>
     <div class="bring">
       <div data-r><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><h3>The whole stack</h3><p>React screens, Node.js and PHP APIs, and the SQL underneath. I don't hand a feature off halfway.</p></div>
@@ -468,10 +471,10 @@ p{margin:0}
     <div class="sec-head" data-r>
       <span class="kicker">Projects</span>
       <h2>Things I've built</h2>
-      <p>My main project is live, so you can use it yourself, not just look at screenshots.</p>
+      <p>Both projects are live, so you can use them yourself, not just look at screenshots.</p>
     </div>
 
-    <div class="case">
+    <div class="case" data-site="studybuddy-np.infinityfreeapp.com/" data-paths='{"chat":"study_room.php","dashboard":"dashboard.php","groups":"join_groups.php","login":"login.php"}'>
       <div data-r>
         <div class="tagrow"><span class="tag live">Live online</span><span class="tag">Solo project</span><span class="tag">Web app</span></div>
         <h3>StudyBuddy</h3>
@@ -557,6 +560,61 @@ p{margin:0}
         </div>
       </div>
     </div>
+
+
+    <!-- ============ KothaFinder ============ -->
+    <div class="case next" data-site="kothafinder.vercel.app/" data-paths='{"search":"search","listing":"listings/1","messages":"inbox","admin":"admin"}'>
+      <div data-r>
+        <div class="tagrow"><span class="tag live">Live online</span><span class="tag">Solo project</span><span class="tag">Full stack</span></div>
+        <h3>KothaFinder</h3>
+        <p class="one">A room and flat finder for Kathmandu Valley. Owners post rooms with photos and a map pin, renters search by rent, area and facilities and message owners, and an admin approves every listing.</p>
+        <div class="case-actions">
+          <a class="btn btn-dark" href="https://kothafinder.vercel.app" target="_blank" rel="noopener">Try the live app</a>
+          <a class="btn btn-line" href="https://github.com/monalishapokharel/kothafinder" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" data-i="github" fill="currentColor"></svg>View the code</a>
+        </div>
+        <p class="demo-note">No sign-up needed: use <b>Demo renter</b> or <b>Demo owner</b> on the login page. The demo uses sample listings marked "Sample". The first load can take a minute while the free server wakes up.</p>
+        <div class="stack" id="kfStack"></div>
+      </div>
+      <div class="devices" data-r style="--d:.1s">
+        <div class="browser">
+          <div class="browser-bar"><div class="lights" aria-hidden="true"><i></i><i></i><i></i></div><div class="url">kothafinder.vercel.app/search</div></div>
+          <div class="screen">
+            <img class="on" data-shot="search" src="img/kf-search.jpg" width="1920" height="1140" loading="lazy" alt="KothaFinder search page with filters for area, rent, type and facilities, and room cards with rent in NPR">
+            <img data-shot="listing" src="img/kf-listing.jpg" width="1920" height="1140" loading="lazy" alt="KothaFinder listing page with a photo gallery, rent, facilities, the owner's phone number and a message form">
+            <img data-shot="messages" src="img/kf-messages.jpg" width="1920" height="1140" loading="lazy" alt="KothaFinder messages between a renter and an owner about a room">
+            <img data-shot="admin" src="img/kf-admin.jpg" width="1920" height="1140" loading="lazy" alt="KothaFinder admin page with counts and a review queue to approve or reject listings">
+          </div>
+        </div>
+        <div class="phone" aria-hidden="true"><div class="in"><div class="status"><span>9:41</span><i><b style="height:4px"></b><b style="height:6px"></b><b style="height:8px"></b><b style="height:10px"></b></i></div>
+          <img class="on" data-shot="search" src="img/kf-phone-search.jpg" alt="" width="540" height="1123" loading="lazy">
+          <img data-shot="listing" src="img/kf-phone-listing.jpg" alt="" width="540" height="1123" loading="lazy">
+          <img data-shot="messages" src="img/kf-phone-messages.jpg" alt="" width="540" height="1123" loading="lazy">
+          <img data-shot="admin" src="img/kf-phone-admin.jpg" alt="" width="540" height="1123" loading="lazy">
+        </div></div>
+        <div class="shot-tabs" role="tablist" aria-label="KothaFinder screens">
+          <button role="tab" aria-selected="true" data-shot="search">Search<i class="bar"></i></button>
+          <button role="tab" aria-selected="false" data-shot="listing">Listing<i class="bar"></i></button>
+          <button role="tab" aria-selected="false" data-shot="messages">Messages<i class="bar"></i></button>
+          <button role="tab" aria-selected="false" data-shot="admin">Admin review<i class="bar"></i></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="story">
+      <div data-r><span class="lbl">The problem</span><h4>Room hunting is word of mouth</h4><p>In Kathmandu Valley, rooms are found through Facebook posts, wall notices and friends of friends. You can't filter by rent or see where a room is before you go.</p></div>
+      <div data-r style="--d:.08s"><span class="lbl">What I built</span><h4>Search, map and messages</h4><p>Owners post rooms with photos and a map pin. Renters filter by area, rent and facilities like water supply, save places and message owners.</p></div>
+      <div data-r style="--d:.16s"><span class="lbl">How it works</span><h4>React, Express, PostgreSQL</h4><p>Prisma on Neon, JWT cookies with three roles, Zod validation, signed photo uploads to Cloudinary and Leaflet with OpenStreetMap.</p></div>
+      <div data-r style="--d:.24s"><span class="lbl">The result</span><h4>Live and tested</h4><p>Deployed on Vercel and Render, with 47 automated tests, including the whole renter, owner and admin flow against a real database.</p></div>
+    </div>
+
+    <ul class="feat">
+      <li data-r><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></span><div><h4>Search that fits Nepal</h4><p>Search by area or district, rent in NPR and must-have facilities. Filters live in the link, so a search can be shared.</p></div></li>
+      <li data-r style="--d:.06s"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><h4>Map view</h4><p>Owners drop a pin; renters switch between a list and a map of the results.</p></div></li>
+      <li data-r style="--d:.12s"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.4 8.4 8 9 4.6-.6 8-4 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span><div><h4>Admin review</h4><p>New and edited listings stay hidden until an admin approves them. Rejections carry a reason the owner sees.</p></div></li>
+      <li data-r><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 15-5-5-8 9"/></svg></span><div><h4>Safe photo uploads</h4><p>Photos go from the browser straight to Cloudinary with a server-signed request, so the API secret never leaves the server.</p></div></li>
+      <li data-r style="--d:.06s"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.8 7L3 21l2-6.2A8 8 0 1 1 21 12z"/></svg></span><div><h4>Messages and saved places</h4><p>Renters write to owners, with an unread badge. Owners can only reply to people who wrote first, which stops spam.</p></div></li>
+      <li data-r style="--d:.12s"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6.5 6.5 0 0 1 3.5 6"/></svg></span><div><h4>Three roles</h4><p>Renter, owner and admin, checked on the server for every request. Nobody can sign up as an admin.</p></div></li>
+    </ul>
 
     <div class="other" data-r>
       <div class="mini" aria-hidden="true"><i></i></div>
@@ -709,8 +767,9 @@ const one = mq.map(([k, n]) => `<span>${svg(k, darkFix[k])}${n}</span>`).join(''
 $('track').innerHTML = one + one.replace(/<span>/g, '<span aria-hidden="true">');
 
 /* StudyBuddy stack chips */
-$('sbStack').innerHTML = [['php','PHP'],['mysql','MySQL'],['js','JavaScript'],['html','HTML'],['css','CSS'],['google','Google OAuth'],['jitsi','Jitsi Meet']]
-  .map(([k, n]) => `<span>${svg(k, darkFix[k])}${n}</span>`).join('');
+const chips = list => list.map(([k, n]) => `<span>${ICONS[k] ? svg(k, darkFix[k]) : '<i class="dot" aria-hidden="true"></i>'}${n}</span>`).join('');
+$('sbStack').innerHTML = chips([['php','PHP'],['mysql','MySQL'],['js','JavaScript'],['html','HTML'],['css','CSS'],['google','Google OAuth'],['jitsi','Jitsi Meet']]);
+$('kfStack').innerHTML = chips([['react','React'],['tw','Tailwind CSS'],['node','Node.js'],['express','Express'],['pg','PostgreSQL'],['prisma','Prisma'],['leaflet','Leaflet maps'],['cloudinary','Cloudinary']]);
 
 /* skill lists */
 document.querySelectorAll('[data-sk]').forEach(ul => {
@@ -763,7 +822,7 @@ const L = [
   [['p','  frontend'],['',': ['],['s','"React"'],['',', '],['s','"JavaScript"'],['',', '],['s','"Tailwind"'],['','],']],
   [['p','  backend'],['',': ['],['s','"Node.js"'],['',', '],['s','"Express"'],['',', '],['s','"PHP"'],['','],']],
   [['p','  databases'],['',': ['],['s','"PostgreSQL"'],['',', '],['s','"MySQL"'],['','],']],
-  [['p','  launched'],['',': '],['s','"StudyBuddy"'],['',', '],['c','// live online']],
+  [['p','  launched'],['',': ['],['s','"StudyBuddy"'],['',', '],['s','"KothaFinder"'],['','],']],
   [['p','  now'],['',': '],['s','"Full Stack Intern @ J-NEX"'],['',',']],
   [['','};']]
 ];
@@ -784,27 +843,29 @@ if (reduced) paintAll(); else {
   }, 900);
 }
 
-/* StudyBuddy screens: auto-advance, pause on hover */
-const shots = { chat:'study_room.php', dashboard:'dashboard.php', groups:'join_groups.php', login:'login.php' };
-const sTabs = [...document.querySelectorAll('.shot-tabs button')], sImgs = [...document.querySelectorAll('.screen img')];
-const pImgs = [...document.querySelectorAll('.phone img')];
-let sIdx = 0, sTimer = null, sPaused = false;
-function show(i, user){ sIdx = i; const key = sTabs[i].dataset.shot;
-  sTabs.forEach((t, k) => { t.setAttribute('aria-selected', k === i); const b = t.querySelector('.bar'); b.classList.remove('run'); void b.offsetWidth; if (k === i && !reduced && !user) b.classList.add('run'); });
-  sImgs.forEach(im => im.classList.toggle('on', im.dataset.shot === key));
-  $('shotUrl').textContent = 'studybuddy-np.infinityfreeapp.com/' + shots[key];
-  pImgs.forEach(im => im.classList.toggle('on', im.dataset.shot === key));
-  clearTimeout(sTimer); if (!reduced && !user) sTimer = setTimeout(() => { if (!sPaused) show((sIdx + 1) % sTabs.length); }, 3500);
-}
-sTabs.forEach((t, i) => t.addEventListener('click', () => show(i, true)));
-const browser = $('browser'), devices = document.querySelector('.devices');
-devices.addEventListener('pointerenter', () => sPaused = true);
-devices.addEventListener('pointerleave', () => { sPaused = false; if (!reduced) show(sIdx); browser.style.transform = ''; });
-if (!reduced && matchMedia('(pointer:fine)').matches) devices.addEventListener('pointermove', e => { const r = browser.getBoundingClientRect();
-  const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
-  browser.style.transform = `perspective(1400px) rotateY(${x * 6}deg) rotateX(${-y * 5}deg)`; });
-const sIO = new IntersectionObserver(es => { if (es[0].isIntersecting) { sIO.disconnect(); show(0); } }, { threshold: .4 });
-sIO.observe(devices);
+/* project screens: auto-advance, pause on hover (one switcher per project) */
+document.querySelectorAll('.case[data-site]').forEach(cs => {
+  const paths = JSON.parse(cs.dataset.paths);
+  const sTabs = [...cs.querySelectorAll('.shot-tabs button')], sImgs = [...cs.querySelectorAll('.screen img')];
+  const pImgs = [...cs.querySelectorAll('.phone img')], url = cs.querySelector('.url');
+  const browser = cs.querySelector('.browser'), devices = cs.querySelector('.devices');
+  let sIdx = 0, sTimer = null, sPaused = false;
+  function show(i, user){ sIdx = i; const key = sTabs[i].dataset.shot;
+    sTabs.forEach((t, k) => { t.setAttribute('aria-selected', k === i); const b = t.querySelector('.bar'); b.classList.remove('run'); void b.offsetWidth; if (k === i && !reduced && !user) b.classList.add('run'); });
+    sImgs.forEach(im => im.classList.toggle('on', im.dataset.shot === key));
+    url.textContent = cs.dataset.site + paths[key];
+    pImgs.forEach(im => im.classList.toggle('on', im.dataset.shot === key));
+    clearTimeout(sTimer); if (!reduced && !user) sTimer = setTimeout(() => { if (!sPaused) show((sIdx + 1) % sTabs.length); }, 3500);
+  }
+  sTabs.forEach((t, i) => t.addEventListener('click', () => show(i, true)));
+  devices.addEventListener('pointerenter', () => sPaused = true);
+  devices.addEventListener('pointerleave', () => { sPaused = false; if (!reduced) show(sIdx); browser.style.transform = ''; });
+  if (!reduced && matchMedia('(pointer:fine)').matches) devices.addEventListener('pointermove', e => { const r = browser.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    browser.style.transform = `perspective(1400px) rotateY(${x * 6}deg) rotateX(${-y * 5}deg)`; });
+  const sIO = new IntersectionObserver(es => { if (es[0].isIntersecting) { sIO.disconnect(); show(0); } }, { threshold: .4 });
+  sIO.observe(devices);
+});
 
 /* skill card spotlight */
 document.querySelectorAll('.sk').forEach(c => c.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(); c.style.setProperty('--mx', e.clientX - r.left + 'px'); c.style.setProperty('--my', e.clientY - r.top + 'px'); }));
