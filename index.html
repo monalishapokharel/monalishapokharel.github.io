@@ -192,10 +192,13 @@ p{margin:0}
 .screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .3s ease}
 .screen img.on{opacity:1}
 .phone{position:absolute;right:-18px;bottom:0;width:27%;min-width:130px;aspect-ratio:540/1123;border-radius:28px;background:#0E1333;padding:8px;box-shadow:0 30px 60px -20px rgba(14,19,51,.6);animation:float 7s ease-in-out infinite}
-.phone .in{position:relative;width:100%;height:100%;border-radius:21px;overflow:hidden;background:#F7F1EA}
-.phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .3s ease}
+.phone .in{position:relative;width:100%;height:100%;border-radius:21px;overflow:hidden;background:#fff}
+.phone .status{position:absolute;left:0;right:0;top:0;height:26px;display:flex;align-items:center;justify-content:space-between;padding:0 14px 0 18px;font:700 10px var(--body);color:#2A1404;z-index:2}
+.phone .status i{display:flex;gap:3px;align-items:flex-end}
+.phone .status i b{width:3px;background:#2A1404;border-radius:1px}
+.phone img{position:absolute;left:0;right:0;top:26px;bottom:0;width:100%;height:calc(100% - 26px);object-fit:cover;object-position:top;opacity:0;transition:opacity .3s ease}
 .phone img.on{opacity:1}
-.phone::before{content:"";position:absolute;top:13px;left:50%;width:30%;height:5px;border-radius:5px;background:#0E1333;transform:translateX(-50%);z-index:2}
+.phone::before{content:"";position:absolute;top:13px;left:50%;width:28%;height:14px;border-radius:10px;background:#0E1333;transform:translateX(-50%);z-index:3}
 .shot-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
 .shot-tabs button{font:600 14px var(--body);border:1.5px solid var(--line);background:#fff;color:var(--muted);padding:8px 14px;border-radius:999px;cursor:pointer;position:relative;overflow:hidden;transition:color .2s,border-color .2s}
 .shot-tabs button:hover{color:var(--ink);border-color:var(--indigo)}
@@ -347,7 +350,7 @@ p{margin:0}
 .foot a{color:#fff;text-decoration:none;font-weight:600}
 
 /* ---------- motion ---------- */
-.js [data-r]{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0s)}
+.js [data-r]{opacity:0;transform:translateY(14px);transition:opacity .45s var(--ease),transform .45s var(--ease);transition-delay:calc(var(--d,0s) * .5)}
 .js [data-r].in{opacity:1;transform:none}
 .js .hero h1 .line span{transform:translateY(105%);animation:rise .9s var(--ease) forwards}
 .js .hero h1 .line:nth-child(2) span{animation-delay:.12s}
@@ -489,7 +492,7 @@ p{margin:0}
             <img data-shot="login" src="img/sb-login.jpg" width="1920" height="1140" alt="StudyBuddy sign-in page with a Continue with Google button">
           </div>
         </div>
-        <div class="phone" aria-hidden="true"><div class="in">
+        <div class="phone" aria-hidden="true"><div class="in"><div class="status"><span>9:41</span><i><b style="height:4px"></b><b style="height:6px"></b><b style="height:8px"></b><b style="height:10px"></b></i></div>
           <img class="on" data-shot="chat" src="img/sb-phone-chat.jpg" alt="" width="540" height="1123">
           <img data-shot="dashboard" src="img/sb-phone-dash.jpg" alt="" width="540" height="1123">
           <img data-shot="groups" src="img/sb-phone-groups.jpg" alt="" width="540" height="1123">
@@ -731,7 +734,7 @@ addEventListener('scroll', onScroll, { passive: true }); addEventListener('resiz
 /* reveal on scroll + count up */
 function countUp(el){ const to = +el.dataset.count, dp = to % 1 ? 1 : 0; if (reduced || to < 2) { el.textContent = to; return; } const t0 = performance.now(), dur = 1200;
   (function f(t){ const k = Math.min(1, (t - t0) / dur); el.textContent = (to * (1 - Math.pow(1 - k, 3))).toFixed(dp); if (k < 1) requestAnimationFrame(f); })(t0); }
-const rIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); e.target.querySelectorAll('[data-count]').forEach(countUp); rIO.unobserve(e.target); } }), { threshold: .15, rootMargin: '0px 0px -40px 0px' });
+const rIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); e.target.querySelectorAll('[data-count]').forEach(countUp); rIO.unobserve(e.target); } }), { threshold: 0, rootMargin: '0px 0px 15% 0px' });
 document.querySelectorAll('[data-r]').forEach(el => { if (reduced) el.classList.add('in'); else { el.querySelectorAll('[data-count]').forEach(c => c.textContent = '0'); rIO.observe(el); } });
 
 /* hero: glow follows the pointer */
