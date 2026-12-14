@@ -273,6 +273,31 @@ p{margin:0}
 .other p{color:var(--muted);font-size:15.5px;margin-top:6px;max-width:62ch}
 @media (max-width:760px){.other{grid-template-columns:1fr;gap:18px;padding:24px}}
 
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;transition:transform .3s var(--ease),box-shadow .3s,border-color .3s}
+.svc:hover{transform:translateY(-4px);border-color:var(--indigo);box-shadow:0 24px 50px -30px rgba(31,42,92,.5)}
+.svc .i{width:48px;height:48px;border-radius:14px;background:var(--indigo);color:#fff;display:grid;place-items:center;margin-bottom:18px}
+.svc .i svg{width:23px;height:23px}
+.svc h3{font-size:23px}
+.svc>p{color:var(--muted);font-size:15.5px;margin:8px 0 16px}
+.svc ul{margin:0 0 18px;padding-left:18px;display:grid;gap:5px;font-size:15px}
+.svc li::marker{color:var(--gold)}
+.svc .for{margin-top:auto;font-size:14px;color:var(--indigo);font-weight:600;background:var(--sky);border-radius:10px;padding:8px 12px}
+.steps{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:st}
+.steps li{position:relative;padding:22px 22px 22px 22px;border-radius:18px;background:var(--night);color:#fff;counter-increment:st}
+.steps li::before{content:counter(st);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--ink);font:800 16px var(--display);margin-bottom:12px}
+.steps h4{font:700 18px var(--display);margin:0 0 6px}
+.steps p{font-size:14.5px;color:var(--on-dark)}
+.svc-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:28px;background:var(--gold-soft);border-radius:20px;padding:22px 28px}
+.svc-cta p{font:600 19px var(--display);color:var(--ink)}
+@media (max-width:960px){.svc-grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+.form select{width:100%;font:500 16px var(--body);color:var(--ink);border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;background:#FBFCFE}
+.form .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:520px){.form .two{grid-template-columns:1fr}}
+
 /* experience */
 .tl{position:relative;padding-left:44px;display:grid;gap:26px}
 .tl::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:3px;border-radius:3px;background:var(--line)}
@@ -377,6 +402,7 @@ p{margin:0}
     <nav aria-label="Main">
       <a href="#about">About</a>
       <a href="#projects">Projects</a>
+      <a href="#services">Services</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
       <a href="#education">Education</a>
@@ -628,6 +654,29 @@ p{margin:0}
   </div>
 </section>
 
+<!-- ============ SERVICES ============ -->
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head" data-r>
+      <span class="kicker">Services</span>
+      <h2>Work with me</h2>
+      <p>I take on freelance projects for businesses, startups and organisations. You work directly with the developer who builds it, from the first call to launch.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc" data-r><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 14h5"/></svg></span><h3>Business websites</h3><p>A fast, mobile-friendly site that tells customers what you do and how to reach you.</p><ul><li>Custom design, no template look</li><li>Contact and enquiry forms</li><li>Works well on phones</li><li>Set up on your domain and hosting</li></ul><span class="for">For shops, clinics, schools, NGOs, travel agencies</span></div>
+      <div class="svc" data-r style="--d:.08s"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></span><h3>Web apps and dashboards</h3><p>Custom software for the way your business works, with logins and a database behind it.</p><ul><li>Booking, listing and ordering systems</li><li>Admin panels with user roles</li><li>Reports and charts from your data</li><li>Khalti or eSewa payments on request</li></ul><span class="for">Built with React, Node.js, PHP, PostgreSQL or MySQL</span></div>
+      <div class="svc" data-r style="--d:.16s"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-2.5 2.5-2.5z"/></svg></span><h3>Fixes and improvements</h3><p>Already have a site or app? I can fix it, speed it up or add the feature you're missing.</p><ul><li>Bug fixes and broken pages</li><li>Mobile layout repairs</li><li>Speed and security checks</li><li>New features on PHP or JavaScript sites</li></ul><span class="for">Small jobs welcome</span></div>
+    </div>
+    <ol class="steps">
+      <li data-r><h4>Free call</h4><p>Tell me what you need. I'll ask questions until the goal is clear.</p></li>
+      <li data-r style="--d:.06s"><h4>Clear quote</h4><p>A written scope, a fixed price and a timeline, agreed before I start.</p></li>
+      <li data-r style="--d:.12s"><h4>Build with updates</h4><p>You see progress on a live preview link every week and can ask for changes.</p></li>
+      <li data-r style="--d:.18s"><h4>Launch and support</h4><p>I put it online, show you how to use it and fix any bugs after launch.</p></li>
+    </ol>
+    <div class="svc-cta" data-r><p>Have a project in mind? Tell me about it and get a free quote.</p><a class="btn btn-dark" href="#contact" id="quoteBtn">Get a free quote</a></div>
+  </div>
+</section>
+
 <!-- ============ EXPERIENCE ============ -->
 <section class="sec" id="experience">
   <div class="wrap">
@@ -721,7 +770,7 @@ p{margin:0}
     <div class="ct-grid">
       <div data-r>
         <h2>Need someone who can build the whole feature?</h2>
-        <p class="sub">Send me a message about a role, a project or a question about my work. Email is the quickest way to reach me.</p>
+        <p class="sub">Send me a message about a freelance project, a role or a question about my work. I usually reply within a day.</p>
         <div class="mailbox">
           <a class="mail" href="mailto:monalisapokharel60@gmail.com">monalisapokharel60@gmail.com</a>
           <button class="copy" type="button" id="copyMail">Copy email</button>
@@ -737,8 +786,14 @@ p{margin:0}
         <p>This opens your email app with your message filled in.</p>
         <label for="fName">Your name</label>
         <input id="fName" name="name" autocomplete="name" required>
-        <label for="fCompany">Company (optional)</label>
+        <label for="fCompany">Company or organisation (optional)</label>
         <input id="fCompany" name="company" autocomplete="organization">
+        <div class="two">
+          <div><label for="fType">What do you need?</label>
+          <select id="fType"><option>A business website</option><option>A web app or dashboard</option><option>A fix or new feature</option><option>A job opportunity</option><option>Something else</option></select></div>
+          <div><label for="fBudget">Budget (optional)</label>
+          <select id="fBudget"><option>Not sure yet</option><option>Under Rs 50,000</option><option>Rs 50,000 to 1,50,000</option><option>Above Rs 1,50,000</option></select></div>
+        </div>
         <label for="fMsg">Message</label>
         <textarea id="fMsg" name="message" required placeholder="Hi Monalisha, …"></textarea>
         <button class="btn btn-gold" type="submit">Open in my email app</button>
@@ -783,7 +838,7 @@ const prog = $('progress');
 const onScroll = () => { const h = document.documentElement; prog.style.transform = `scaleX(${h.scrollTop / (h.scrollHeight - h.clientHeight || 1)})`; tlUpdate(); };
 const links = [...document.querySelectorAll('.top nav a[href^="#"]')];
 const navIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id)); }), { rootMargin: '-45% 0px -50% 0px' });
-['about','projects','experience','skills','education','contact'].forEach(id => navIO.observe($(id)));
+['about','projects','services','experience','skills','education','contact'].forEach(id => navIO.observe($(id)));
 
 /* timeline fill */
 const tl = $('tl'), tlFill = $('tlFill');
@@ -894,8 +949,9 @@ $('sbForm').addEventListener('submit', e => {
 /* contact form -> email app */
 $('mailForm').addEventListener('submit', e => { e.preventDefault();
   const n = $('fName').value.trim(), c = $('fCompany').value.trim(), m = $('fMsg').value.trim();
-  const subject = `Hello from ${n}${c ? ' (' + c + ')' : ''}`;
-  location.href = `mailto:monalisapokharel60@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(m + '\n\n' + n + (c ? '\n' + c : ''))}`; });
+  const t = $('fType').value, bd = $('fBudget').value;
+  const subject = `${t}: message from ${n}${c ? ' (' + c + ')' : ''}`;
+  location.href = `mailto:monalisapokharel60@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(m + '\n\nWhat I need: ' + t + '\nBudget: ' + bd + '\n\n' + n + (c ? '\n' + c : ''))}`; });
 
 /* copy email */
 $('copyMail').addEventListener('click', async e => {
